@@ -98,7 +98,23 @@ Create an isolated Python environment:
 python -m venv .venv
 ```
 
-### Step 3: Activate the Virtual Environment
+### Step 3: Create Required Output Folders
+
+Before running the application, create the folders used to store generated recordings and reports.
+
+```powershell
+mkdir outputs
+mkdir temp_uploads
+```
+
+- `outputs/` – Stores generated video recordings, CSV reports, JSON reports and other analysis results.
+- `temp_uploads/` – Stores temporary files uploaded during application usage.
+
+**Note:** If these folders already exist in the repository, you do not need to create them again.
+
+The application may generate files inside these folders while running.
+
+### Step 4: Activate the Virtual Environment
 
 For Windows PowerShell:
 
@@ -112,7 +128,7 @@ For Windows Command Prompt:
 .venv\Scripts\activate.bat
 ```
 
-### Step 4: Install Dependencies
+### Step 5: Install Dependencies
 
 Upgrade pip:
 
@@ -128,7 +144,7 @@ pip install -r requirements.txt
 
 This installs the dependencies listed in `requirements.txt`.
 
-### Step 5: Run the Application
+### Step 6: Run the Application
 
 Start the Streamlit application:
 
